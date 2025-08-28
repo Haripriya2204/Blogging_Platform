@@ -228,13 +228,9 @@ The frontend will be running on `http://localhost:5173`
 4. Push to branch: `git push origin feature-name`
 5. Submit a pull request
 
-## 📝 License
-
-This project is licensed under the MIT License.
-
 ## 🆘 Support
 
-For support, email your-email@example.com or create an issue in the repository.
+For support, email donepudiharipriya2204@gmail.com or create an issue in the repository.
 
 ---
 
